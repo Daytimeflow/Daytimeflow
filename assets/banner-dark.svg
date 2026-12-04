@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <!-- Canvas background gradient -->
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#0E131D"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
+
+    <!-- Restrained warm daylight rim glow -->
+    <radialGradient id="amber-ambient" cx="16%" cy="22%" r="48%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle emerald telemetry glow on right panel -->
+    <radialGradient id="emerald-ambient" cx="84%" cy="55%" r="36%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Fine 32px engineering grid -->
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1F2937" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+
+    <!-- Grid mask: keep typography zone clean, reveal grid on right and edges -->
+    <linearGradient id="grid-fade" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="1280" height="320" fill="url(#grid-fade)"/>
+    </mask>
+
+    <!-- Logo mark gradient -->
+    <linearGradient id="logo-amber" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <!-- Panel card surface -->
+    <linearGradient id="panel-bg" x1="744" y1="42" x2="1220" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131926"/>
+      <stop offset="100%" stop-color="#0D111A"/>
+    </linearGradient>
+
+    <!-- OLED bar bezel -->
+    <linearGradient id="oled-bezel" x1="768" y1="68" x2="768" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#283345"/>
+      <stop offset="100%" stop-color="#161D2B"/>
+    </linearGradient>
+
+    <!-- Progress bar fills -->
+    <linearGradient id="bar-amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bar-emerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+
+    <clipPath id="canvas-clip">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Base canvas -->
+    <rect width="1280" height="320" fill="url(#bg-dark)"/>
+    <rect width="1280" height="320" fill="url(#grid-dark)" mask="url(#grid-mask)"/>
+    <rect width="1280" height="320" fill="url(#amber-ambient)"/>
+    <rect width="1280" height="320" fill="url(#emerald-ambient)"/>
+
+    <!-- Subtle top highlight hairline -->
+    <line x1="24" y1="1" x2="1256" y2="1" stroke="#334155" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- LEFT BRAND BLOCK -->
+    <!-- Minimalist Geometric "Daytime Flow" Logo Mark (52x52 at x=64, y=68) -->
+    <g transform="translate(64, 68)">
+      <rect x="0" y="0" width="52" height="52" rx="12" fill="#111622" stroke="#263143" stroke-width="1.2"/>
+      <!-- Rising sun arc above horizon -->
+      <path d="M 14 27 A 12 12 0 0 1 38 27" stroke="url(#logo-amber)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      <circle cx="26" cy="22" r="2.6" fill="#F59E0B"/>
+      <!-- Horizon & parallel flow lines -->
+      <line x1="11" y1="29.5" x2="41" y2="29.5" stroke="#F3F4F6" stroke-width="2" stroke-linecap="round"/>
+      <line x1="15" y1="35.5" x2="37" y2="35.5" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="20" y1="41" x2="32" y2="41" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Brand Wordmark + Studio Tag -->
+    <text x="134" y="106" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2">Daytimeflow</text>
+
+    <g transform="translate(388, 82)">
+      <rect x="0" y="0" width="98" height="24" rx="12" fill="#141B29" stroke="#263143" stroke-width="1"/>
+      <circle cx="13" cy="12" r="3" fill="#F59E0B"/>
+      <text x="23" y="16" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">INDIE LAB</text>
+    </g>
+
+    <!-- Subtitle (EN) -->
+    <text x="64" y="162" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', sans-serif" font-size="17" font-weight="500" letter-spacing="-0.1">
+      Solo AI Factory<tspan fill="#F59E0B" dx="9">·</tspan><tspan dx="9">macOS Utilities</tspan><tspan fill="#22C55E" dx="9">·</tspan><tspan dx="9">Multi-Agent Systems</tspan>
+    </text>
+
+    <!-- Subtitle (ZH) -->
+    <text x="64" y="198" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', sans-serif" font-size="16" font-weight="400" letter-spacing="0.6">一个人和他的 AI 研发车间</text>
+
+    <!-- Bottom engineering ruler / metadata -->
+    <line x1="64" y1="234" x2="664" y2="234" stroke="#1F2937" stroke-width="1"/>
+    <g transform="translate(64, 254)">
+      <circle cx="5" cy="6" r="3.5" fill="#22C55E"/>
+      <text x="17" y="10" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.6">SHIPPING NATIVE TOOLS</text>
+      <text x="190" y="10" fill="#475569" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5">/</text>
+      <text x="208" y="10" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.6">DUAL-MACHINE AI WORKFLOW</text>
+      <text x="408" y="10" fill="#475569" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5">/</text>
+      <text x="426" y="10" fill="#F59E0B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.6">BUILDING IN PUBLIC</text>
+    </g>
+
+    <!-- RIGHT COMPACT ABSTRACT INSTRUMENT PANEL (x=744..1220, y=40..280) -->
+    <g>
+      <!-- Outer card -->
+      <rect x="744" y="40" width="476" height="240" rx="14" fill="url(#panel-bg)" stroke="#232E40" stroke-width="1.2"/>
+      <line x1="760" y1="41" x2="1204" y2="41" stroke="#3B4963" stroke-opacity="0.4" stroke-width="1"/>
+
+      <!-- Panel top header bar -->
+      <circle cx="764" cy="58" r="3" fill="#22C55E"/>
+      <text x="774" y="61.5" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">WORKSHOP TELEMETRY</text>
+      <text x="1200" y="61.5" text-anchor="end" fill="#64748B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="0.8">OLED · MESH</text>
+
+      <!-- Upper module: Simulated OLED Touch Bar quota strip -->
+      <g transform="translate(764, 74)">
+        <rect x="0" y="0" width="436" height="52" rx="10" fill="#05070B" stroke="url(#oled-bezel)" stroke-width="1.2"/>
+        <!-- Subtle top glass sheen -->
+        <line x1="12" y1="1.2" x2="424" y2="1.2" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+
+        <!-- Slot 1: Codex -->
+        <rect x="10" y="9" width="136" height="34" rx="7" fill="#111622" stroke="#1F2937" stroke-width="1"/>
+        <circle cx="22" cy="21" r="2.8" fill="#F59E0B"/>
+        <text x="30" y="24" fill="#E2E8F0" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">CDX</text>
+        <text x="136" y="24" text-anchor="end" fill="#F59E0B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">78%</text>
+        <rect x="20" y="31" width="116" height="4.5" rx="2.25" fill="#1E293B"/>
+        <rect x="20" y="31" width="90" height="4.5" rx="2.25" fill="url(#bar-amber)"/>
+
+        <!-- Slot 2: Antigravity -->
+        <rect x="154" y="9" width="138" height="34" rx="7" fill="#111622" stroke="#1F2937" stroke-width="1"/>
+        <circle cx="166" cy="21" r="2.8" fill="#22C55E"/>
+        <text x="174" y="24" fill="#E2E8F0" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">AGY</text>
+        <text x="282" y="24" text-anchor="end" fill="#22C55E" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">92%</text>
+        <rect x="164" y="31" width="118" height="4.5" rx="2.25" fill="#1E293B"/>
+        <rect x="164" y="31" width="108" height="4.5" rx="2.25" fill="url(#bar-emerald)"/>
+
+        <!-- Slot 3: Live token rate -->
+        <rect x="300" y="9" width="126" height="34" rx="7" fill="#0E1420" stroke="#1F2937" stroke-width="1"/>
+        <text x="311" y="23" fill="#64748B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7">TOK/MIN</text>
+        <text x="311" y="36" fill="#F3F4F6" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">18.4k</text>
+        <!-- Mini equalizer bars -->
+        <rect x="380" y="27" width="4" height="9" rx="1.5" fill="#22C55E" fill-opacity="0.45"/>
+        <rect x="387" y="22" width="4" height="14" rx="1.5" fill="#22C55E" fill-opacity="0.65"/>
+        <rect x="394" y="25" width="4" height="11" rx="1.5" fill="#22C55E" fill-opacity="0.8"/>
+        <rect x="401" y="17" width="4" height="19" rx="1.5" fill="#22C55E"/>
+        <rect x="408" y="20" width="4" height="16" rx="1.5" fill="#F59E0B"/>
+      </g>
+
+      <!-- Divider -->
+      <line x1="764" y1="142" x2="1200" y2="142" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Lower module: 3 collaborative agent nodes with clean circuit traces -->
+      <g transform="translate(764, 156)">
+        <!-- Orthogonal circuit connectors -->
+        <path d="M 134 45 L 178 45 L 178 21 L 236 21" stroke="#334155" stroke-width="1.4" fill="none"/>
+        <path d="M 134 45 L 178 45 L 178 72 L 236 72" stroke="#334155" stroke-width="1.4" fill="none"/>
+        <!-- Active signal highlights -->
+        <path d="M 134 45 L 178 45 L 178 21 L 236 21" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="4 4" fill="none"/>
+        <path d="M 178 45 L 178 72 L 236 72" stroke="#22C55E" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="4 4" fill="none"/>
+        <!-- Junction dot -->
+        <circle cx="178" cy="45" r="3" fill="#F59E0B"/>
+        <circle cx="236" cy="21" r="2.5" fill="#F59E0B"/>
+        <circle cx="236" cy="72" r="2.5" fill="#22C55E"/>
+
+        <!-- Node 1: Architect -->
+        <rect x="0" y="18" width="134" height="54" rx="9" fill="#111622" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+        <rect x="12" y="30" width="8" height="8" rx="2" fill="#F59E0B"/>
+        <text x="27" y="38" fill="#F3F4F6" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">ARCHITECT</text>
+        <text x="12" y="57" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="9.5">Gemini · Plan</text>
+
+        <!-- Node 2: Worker -->
+        <rect x="240" y="0" width="196" height="40" rx="8" fill="#111622" stroke="#263143" stroke-width="1.1"/>
+        <circle cx="255" cy="20" r="3.2" fill="#22C55E"/>
+        <text x="266" y="18" fill="#F3F4F6" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600">WORKER · SOL</text>
+        <text x="266" y="31" fill="#64748B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="9">Parallel Build &amp; Tests</text>
+
+        <!-- Node 3: Reviewer -->
+        <rect x="240" y="52" width="196" height="40" rx="8" fill="#111622" stroke="#263143" stroke-width="1.1"/>
+        <circle cx="255" cy="72" r="3.2" fill="#38BDF8"/>
+        <text x="266" y="70" fill="#F3F4F6" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600">AUDIT · TERRA</text>
+        <text x="266" y="83" fill="#64748B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="9">Cross-Model Red-Team</text>
+      </g>
+
+      <!-- Subtle bottom telemetry strip inside panel -->
+      <text x="764" y="266" fill="#64748B" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">3 AGENTS LINKED</text>
+      <text x="1200" y="266" text-anchor="end" fill="#22C55E" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">● ALL SYSTEMS NOMINAL</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" stroke="#1F2937" stroke-width="1"/>
+</svg>
