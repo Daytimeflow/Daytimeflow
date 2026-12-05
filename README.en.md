@@ -16,7 +16,7 @@ Hi, I'm **Daytimeflow**. I use AI a lot to write code and build projects. When a
 
 | Project | What it does | Get started |
 | --- | --- | --- |
-| [🎛️ AgentBar](https://github.com/Daytimeflow/AgentBar) | Turns an idle MacBook Touch Bar into a live AI coding quota monitor for six popular AI clients on macOS 12+. It switches panels with apps and subscriptions with models. | [Download the latest release](https://github.com/Daytimeflow/AgentBar/releases/latest) · [Installation guide](https://github.com/Daytimeflow/AgentBar#%E5%AE%89%E8%A3%85) |
+| [🎛️ AgentBar](https://github.com/Daytimeflow/AgentBar/blob/main/README.en.md) | Turns an idle MacBook Touch Bar into a live AI coding quota monitor for six popular AI clients on macOS 12+. It switches panels with apps and subscriptions with models. | [Download the latest release](https://github.com/Daytimeflow/AgentBar/releases/latest) · [Installation guide](https://github.com/Daytimeflow/AgentBar/blob/main/README.en.md#how-to-install-the-easy-way) |
 | [⚔️ Antigravity Codex Commander](https://github.com/Daytimeflow/antigravity-codex-commander) | Brings your existing Antigravity and ChatGPT subscriptions together as an AI team: Gemini handles architecture and design, while Codex tackles code, tests and reviews, without an extra API bill. | [Architecture and getting started](https://github.com/Daytimeflow/antigravity-codex-commander) |
 | [🍺 homebrew-tap](https://github.com/Daytimeflow/homebrew-tap) | The Homebrew tap for my macOS utilities. I'll put new tools here as they arrive. | [View the tap](https://github.com/Daytimeflow/homebrew-tap) |
 
