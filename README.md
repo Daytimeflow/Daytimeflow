@@ -6,72 +6,26 @@
   </picture>
 </p>
 
-<!-- TODO: 待小红书 IP 定名后补充中文主理人名与主页链接 -->
+**中文** · [English](./README.en.md)
 
-> Turning daily engineering friction into crisp native utilities, while building a solo AI software factory powered by multi-model collaboration and dual-machine automation.
->
-> 专注把日常开发痛点打磨成顺手的原生小工具，同时持续探索「一个人 + 多模型协作 + 双机自动化」的个人 AI 研发车间。
+你好，我是 **Daytimeflow**。平时重度用 AI 写代码、做项目，碰到顺手想吐槽的小麻烦，就自己攒个工具解决。下面这些都是我自己每天真正在用、确实省事了才搬出来开源的玩意，没什么花活，拿去就能用。
 
----
+<!-- 定好小红书/公众号 IP 名后，在此补充主页链接 -->
 
-### Featured Products
+## 🧰 已经开源、直接能用的作品
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Daytimeflow/AgentBar">
-        <img src="https://raw.githubusercontent.com/Daytimeflow/AgentBar/main/assets/demo.gif" alt="AgentBar — Native MacBook Pro Touch Bar Monitor for 6 AI Coding Agents" width="100%" />
-      </a>
-      <br /><br />
-      <strong><a href="https://github.com/Daytimeflow/AgentBar">AgentBar</a></strong>
-      <br />
-      <sub>
-        <a href="https://github.com/Daytimeflow/AgentBar/releases"><img alt="AgentBar Release" src="https://img.shields.io/github/v/release/Daytimeflow/AgentBar?style=flat-square&color=22C55E&labelColor=111622" /></a>
-        <a href="https://github.com/Daytimeflow/AgentBar/blob/main/LICENSE"><img alt="AgentBar License" src="https://img.shields.io/github/license/Daytimeflow/AgentBar?style=flat-square&color=F59E0B&labelColor=111622" /></a>
-        <img alt="macOS" src="https://img.shields.io/badge/macOS-Swift%20AppKit-94A3B8?style=flat-square&labelColor=111622" />
-      </sub>
-      <br /><br />
-      面向 6 大 AI Coding Agent 的原生 MacBook Pro Touch Bar 额度与 Token 监视器——切应用自动换面板、切模型自动换订阅，零延迟常驻键盘上方。
-      <br /><br />
-      <code>brew tap Daytimeflow/tap</code> · <a href="https://github.com/Daytimeflow/AgentBar#%E5%AE%89%E8%A3%85">一键安装指南 &rarr;</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Daytimeflow/antigravity-codex-commander">
-        <img src="https://raw.githubusercontent.com/Daytimeflow/antigravity-codex-commander/main/assets/hero-promo-zh.png" alt="Antigravity Codex Commander — Multi-Model Orchestrator" width="100%" />
-      </a>
-      <br /><br />
-      <strong><a href="https://github.com/Daytimeflow/antigravity-codex-commander">Antigravity Codex Commander</a></strong>
-      <br />
-      <sub>
-        <a href="https://github.com/Daytimeflow/antigravity-codex-commander/stargazers"><img alt="Commander Stars" src="https://img.shields.io/github/stars/Daytimeflow/antigravity-codex-commander?style=flat-square&color=F59E0B&labelColor=111622" /></a>
-        <a href="https://github.com/Daytimeflow/antigravity-codex-commander/blob/main/LICENSE"><img alt="Commander License" src="https://img.shields.io/github/license/Daytimeflow/antigravity-codex-commander?style=flat-square&color=22C55E&labelColor=111622" /></a>
-        <img alt="Zero API Key" src="https://img.shields.io/badge/Mode-Zero%20API%20Key-94A3B8?style=flat-square&labelColor=111622" />
-      </sub>
-      <br /><br />
-      把 Google Antigravity 与 ChatGPT 订阅合编成一支分工明确的 AI 工程团队——零 API 账单、多模型路由、防套娃锁与跨模型红队审查。
-      <br /><br />
-      <a href="https://github.com/Daytimeflow/antigravity-codex-commander">架构说明与安装 &rarr;</a>
-    </td>
-  </tr>
-</table>
+| 作品 | 一句话干嘛的 | 入口 |
+| --- | --- | --- |
+| [🎛️ AgentBar](https://github.com/Daytimeflow/AgentBar) | 把吃灰的 MacBook Touch Bar 改造成 AI 编程额度实时监控条，支持 6 款主流 AI 客户端（macOS 12+），切软件自动换面板、切模型自动切订阅。 | [下载最新版](https://github.com/Daytimeflow/AgentBar/releases/latest) · [安装指南](https://github.com/Daytimeflow/AgentBar#%E5%AE%89%E8%A3%85) |
+| [⚔️ Antigravity Codex Commander](https://github.com/Daytimeflow/antigravity-codex-commander) | 用已有 Antigravity 和 ChatGPT 订阅编成一支分工明确的 AI 小队——Gemini 管架构和审美，Codex 管啃代码、补测试和挑刺，免额外 API 账单。 | [架构与上手](https://github.com/Daytimeflow/antigravity-codex-commander) |
+| [🍺 homebrew-tap](https://github.com/Daytimeflow/homebrew-tap) | 我做的 macOS 小工具统一 Homebrew 安装源，后面有新工具都会放这里。 | [查看源](https://github.com/Daytimeflow/homebrew-tap) |
 
-### Tooling & Distribution
+## 🧪 正在折腾的新玩意
 
-- **[`Daytimeflow/homebrew-tap`](https://github.com/Daytimeflow/homebrew-tap)** — macOS 独立工具统一 Homebrew 分发源，执行 `brew tap Daytimeflow/tap` 即可一键安装与跟随更新。
+最近还在折腾几件挺好玩的事：让出门带的 Mac 给家里闲置 PC 自动派活写代码、给 AI 工作流做个自己找卡点的体检面板、调一个丝滑点的鸿蒙相册，业余也在画一套山海志怪独立游戏的坑。哪一个跑通、真好用、脱完敏，我就放到上面并同步发实测分享。
 
-### In the Workshop · Building in Public
+## 🌟 关于
 
-> 以下方向目前在个人实验室持续打磨中（私有孵化阶段，成熟后择机开源或分享复盘）：
+这些工具最初都是为了让自己偷点懒、少点重复劳动。如果刚好也帮到了你，去对应仓库点个 ⭐ 就是最大的鼓励；踩到坑或者有什么脑洞，欢迎直接在对应仓库提 Issue 聊。
 
-- **PC Loop Hub** `Building` — Mac 发单、家用 PC 自动接单执行与 PR 复审的双机异步 AI 工厂
-- **Factory RSI** `Experimenting` — AI 工作流摩擦自诊断与多模型会诊升级面板
-- **HarmonyOS iCloud Gallery** `Prototyping` — 鸿蒙原生高帧率相册手势与时间轴体验优化
-- **《镇妖》ZhenYao** `Designing` — 山海志怪题材 2.5D 妖兽探索与回合制独立游戏策划
-
----
-
-### Connect & Updates
-
-- **GitHub**: [@Daytimeflow](https://github.com/Daytimeflow)
-- **小红书**: 建设中 *(Coming Soon)*
-<!-- TODO: 待小红书 IP 定名后补充中文主理人名与主页链接 -->
+<!-- 定好小红书/公众号 IP 名后，在此补充主页链接 -->
