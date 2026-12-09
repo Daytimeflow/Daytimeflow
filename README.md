@@ -18,6 +18,7 @@
 | --- | --- | --- |
 | [🎛️ AgentBar](https://github.com/Daytimeflow/AgentBar) | 把吃灰的 MacBook Touch Bar 改造成 AI 编程额度实时监控条，支持 6 款主流 AI 客户端（macOS 12+），切软件自动换面板、切模型自动切订阅。 | [下载最新版](https://github.com/Daytimeflow/AgentBar/releases/latest) · [安装指南](https://github.com/Daytimeflow/AgentBar#%E6%80%8E%E4%B9%88%E8%A3%85%E6%9C%80%E7%9C%81%E4%BA%8B%E7%9A%84%E5%8A%9E%E6%B3%95) |
 | [⚔️ Antigravity Codex Commander](https://github.com/Daytimeflow/antigravity-codex-commander) | 用已有 Antigravity 和 ChatGPT 订阅编成一支分工明确的 AI 小队——Gemini 管架构和审美，Codex 管啃代码、补测试和挑刺，免额外 API 账单。 | [架构与上手](https://github.com/Daytimeflow/antigravity-codex-commander) |
+| [🏷️ Session Title](https://github.com/Daytimeflow/agy-session-title) | 给 Google Antigravity 会话自动起一眼看懂的结构化标题，支持零配置/后台双模式、手改自动上锁，以及历史批量预览与一键撤销（macOS / Linux）。 | [下载最新版](https://github.com/Daytimeflow/agy-session-title/releases/latest) · [安装指南](https://github.com/Daytimeflow/agy-session-title#%E6%80%8E%E4%B9%88%E8%A3%85%E6%9C%80%E7%9C%81%E4%BA%8B%E7%9A%84%E5%8A%9E%E6%B3%95) |
 | [🍺 homebrew-tap](https://github.com/Daytimeflow/homebrew-tap) | 我做的 macOS 小工具统一 Homebrew 安装源，后面有新工具都会放这里。 | [查看源](https://github.com/Daytimeflow/homebrew-tap) |
 
 ## 🧪 正在折腾的新玩意
